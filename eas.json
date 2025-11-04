@@ -1,0 +1,61 @@
+{
+  "build": {
+    "prod": {
+      "channel": "prod",
+      "android": {
+        "buildType": "apk"
+      },
+      "ios": {
+        "image": "latest"
+      },
+      "env": {
+        "EXPO_PUBLIC_CHANNEL": "prod"
+      }
+    },
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_CHANNEL": "default"
+      }
+    },
+    "staging-android": {
+      "releaseChannel": "staging"
+    },
+    "testing-android": {
+      "releaseChannel": "testing"
+    },
+    "prod-ios": {
+      "releaseChannel": "testing-ios"
+    },
+    "production": {
+      "releaseChannel": "prod",
+      "android": {
+        "buildType": "apk"
+      },
+      "ios": {
+        "image": "latest"
+      }
+    },
+    "xyz": {
+      "channel": "xyz",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_CHANNEL": "xyz"
+      }
+    },
+    "xyz-dev": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_CHANNEL": "xyz"
+      }
+    }
+  },
+  "cli": {
+    "version": ">= 0.52.0",
+    "requireCommit": false
+  }
+}

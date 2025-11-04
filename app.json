@@ -1,0 +1,119 @@
+{
+  "name": "Afinidata",
+  "displayName": "Afinidata",
+  "expo": {
+    "name": "Afinidata",
+    "slug": "afini-app-v2",
+    "version": "1.2.40",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "jsEngine": "hermes",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "scheme": "afini",
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/f5ac75d7-0962-4e08-8f01-71d3e347abcc"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.afinidata.afiniapp",
+      "buildNumber": "1.1.84",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "requireFullScreen": false,
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "Your email will be used for internal analytics and personalized product enhancements",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.afinidata.afiniapp",
+      "googleServicesFile": "./google-services.json",
+      "versionCode": 209,
+      "permissions": [
+        "USER_FACING_NOTIFICATIONS",
+        "NOTIFICATIONS",
+        "com.google.android.gms.permission.AD_ID",
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "afini"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-tracking-transparency",
+        {
+          "userTrackingPermission": "Your email will be used for internal analytics and personalized product enhancements"
+        }
+      ],
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      "expo-build-properties",
+      "expo-localization",
+      "expo-font",
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+          "useFrameworks": "static",
+          "buildReactNativeFromSource": true,
+           "forceStaticLinking": ["RNFBApp"]
+          }
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true,
+          "useSQLCipher": true,
+          "android": {
+            // Override the shared configuration for Android
+            "enableFTS": false,
+            "useSQLCipher": false
+          },
+          "ios": {
+            // You can also override the shared configurations for iOS
+            "customBuildFlags": ["-DSQLITE_ENABLE_DBSTAT_VTAB=1 -DSQLITE_ENABLE_SNAPSHOT=1"]
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f5ac75d7-0962-4e08-8f01-71d3e347abcc"
+      }
+    },
+    "runtimeVersion": "2.0.0",
+    "expo":{
+      "runtimeVersion": "2.0.0"
+    }
+  }
+}

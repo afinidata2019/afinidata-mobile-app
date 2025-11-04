@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>83282593069-snefrlf05khto4bo36b8gn4hlnk0p6cf.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.83282593069-snefrlf05khto4bo36b8gn4hlnk0p6cf</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>83282593069-umf075o088tr0lha76va8ufctg85nfj9.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDseTD5iXzNJEO3IigdOH03HGy8zgS4wig</string>
+	<key>GCM_SENDER_ID</key>
+	<string>83282593069</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.afinidata.afiniapp</string>
+	<key>PROJECT_ID</key>
+	<string>afiniapp-c7af6</string>
+	<key>STORAGE_BUCKET</key>
+	<string>afiniapp-c7af6.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:83282593069:ios:acfa677cb0334b3b7abfa4</string>
+</dict>
+</plist>

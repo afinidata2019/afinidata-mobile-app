@@ -1,0 +1,162 @@
+[
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño decir diez o más palabras separadas (como \"pelota\" o nombres como \"mamá\")"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede tu niño saltar con ambos pies despegando del suelo"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño hablar usando oraciones de tres o más palabras que van juntas (por ejemplo, \"Quiero galleta\" o \"La casa es grande\")"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño cantar una canción corta o repetir partes de una rima por sí mismo de memoria"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño hacer preguntas correctamente usando cualquiera de las palabras \"dónde\" o \"quién\", \"qué\", \"cuál\""
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Pregunta el niño acerca de personas conocidas que no sean sus padres cuando no están presentes (p. ej., \" Dónde está mi hermano \")"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño usar correctamente cualquiera de las palabras \"yo\", \"tú\", \"él\" o \"ella\"  (p. ej., \"voy a la tienda\" o \"él come arroz\")"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño contar hasta cinco objetos (p. ej., juguetes, dedos, personas)"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño identificar al menos un color (por ejemplo, rojo, amarillo, azul)"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Si le muestras al niño dos objetos de diferente tamaño,  puede decirte cuál es el grande y cuál el pequeño"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Si señala un objeto,  puede el niño usar correctamente las palabras \"debajo\", \"sobre\"o \"en\" para describir dónde está (p. ej., \"La taza está sobre la mesa\" en lugar de \"La taza está en el mesa.\")."
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño explicar con palabras para qué se usan objetos comunes como una cama, una taza o una silla"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño vestirse solo (p. ej., ponerse la camisa o los pantalones sin ayuda)"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "El niño pregunta \"por qué\" (p. ej., \" Por qué es color rojo \")"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Si le pide al niño que le dé tres objetos (p. ej., frijoles, piedras, ),  el niño le da la cantidad correcta"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Patea, golpea o muerde a menudo el niño a otros niños o adultos"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "El niño se vuelve extremadamente tímido o retraído en situaciones nuevas"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Actúa el niño con frecuencia de forma impulsiva o sin pensar (p. ej., sale corriendo a la calle sin mirar)"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Puede el niño decir lo que les disgusta o gusta a los demás (p. ej., \"a mamá no le gustan las frutas\", \"a papá le gusta el fútbol\")"
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño hablar sobre cosas que sucedieron en el pasado utilizando un lenguaje correcto (p. ej., \"Ayer jugué con mi hermana\" o \"La semana pasada fue al mercado\")"
+  }
+]

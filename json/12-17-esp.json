@@ -1,0 +1,186 @@
+[
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": 12,
+    "Percentage": 100,
+    "Area": 1,
+    "Question": "El niño busca un objeto de interés cuando se le esconde"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": 12,
+    "Percentage": 100,
+    "Area": 2,
+    "Question": "Puede el niño deslizarse, gatear o rodar hacia adelante por sí mismo"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": 12,
+    "Percentage": 100,
+    "Area": 1,
+    "Question": "Puede el niño decir una o más palabras (\"mamá\" o \"gua\" para \"agua\")"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño mantener una posición de pie por sí mismo, sin recibir apoyo ni agarrarse"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño seguir instrucciones simples (por ejemplo, \"Ven aquí\" o \"Levántate\")"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Imita el niño los comportamientos de los demás (p. ej., lavarse las manos o los platos)"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño subirse a un objeto como un banco o una silla"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "El niño es amable con los niños más pequeños (p. ej., les habla amablemente y los toca suavemente)"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Muestra el niño curiosidad por aprender cosas nuevas (por ejemplo, haciendo preguntas o explorando un área nueva)"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño señalar a una persona u objeto cuando se le pregunta (p. ej.,\" Dónde está la pelota \" o \" Dónde está mamá \" )"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño patear una pelota o un objeto redondo con el pie"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Involucra el niño a otros en el juego (es decir, juega juegos interactivos con otros niños)"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "Muestra el niño simpatía o se ve preocupado cuando otros están heridos o tristes"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño correr más de unos pocos pasos sin caerse o tropezarse con objetos"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño beber solo de una taza (sin tapa) sin derramar"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño apilar tres o más objetos pequeños (por ejemplo, bloques, vasos, tapas de botellas) uno encima del otro"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño responder preguntas sencillas (p. ej., \" Quieres agua \") diciendo \"sí\" o \"no\", en lugar de asentir con la cabeza"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Juega el niño fingiendo que los objetos son otra cosa (p. ej., imagina que una botella es una muñeca, una piedra es un automóvil o una cuchara es un avión)"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño nombrar correctamente al menos a un miembro de la familia que no sea mamá y papá (por ejemplo, el nombre del hermano, hermana, tía, tío)"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño pedir algo (p. ej., comida, agua) por su nombre cuando lo quiere"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño caminar hacia atrás"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Si le muestra al niño un objeto que conoce bien (p. ej., una taza o un animal),  puede nombrarlo constantemente"
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño decir diez o más palabras separadas (por ejemplo, nombres como \"mamá\" u objetos como \"pelota\")"
+  }
+]

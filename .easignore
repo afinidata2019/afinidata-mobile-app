@@ -1,0 +1,44 @@
+# Dependencies
+node_modules
+npm-debug.*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Expo / Metro / Babel
+.expo
+.expo-shared
+.expo-dev-client
+.cache
+babel-cache
+dist
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs
+*.tmp
+
+# Build artifacts
+android/build
+android/app/build
+ios/build
+ios/Pods
+ios/DerivedData
+
+# Local environment
+.env.local
+.env.development
+.env.test
+.env.production
+
+# IDE / editor
+.vscode
+.idea
+*.iml
+
+# Other
+coverage

@@ -1,0 +1,210 @@
+[
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 6,
+    "Percentage": 100,
+    "Area": 1,
+    "Question": "El niño/la niña muestra interés en nuevos objetos que se coloquan en frente de él/ella tratándolos de alcanzar"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 6,
+    "Percentage": 100,
+    "Area": 2,
+    "Question": "Puede el niño/la niña dar vuelta de su espalda a su estómago o de su estómago a su espalda, por sí solo/a"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 6,
+    "Percentage": 100,
+    "Area": 3,
+    "Question": "El niño/la niña muestra con frecuencia afecto hacia los demás (como abraza a los padres, hermanos o hermanas)"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 9,
+    "Percentage": 100,
+    "Area": 1,
+    "Question": "Puede el niño/la niña hacer sonidos simples como \"pa,\" \"ma,\" o \"ta \""
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 9,
+    "Percentage": 100,
+    "Area": 1,
+    "Question": "El niño/la niña reconoce su nombre o apodo  Es decir él/ella responde de manera diferente a su nombre que a otros sonidos o palabras."
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 9,
+    "Percentage": 100,
+    "Area": 2,
+    "Question": "Puede el niño/la niña mantenerse parado/a mientras se sostiene de una persona u objeto (como pared o mueble)"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño/la niña recoger un objeto pequeño (como un juguete pequeño) usando solamente una mano"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "El niño juega golpeando un objeto en una mesa o en el suelo"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "El niño cambia de posición o se mueve intencionalmente para agarrar objetos que están fuera de su alcance"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "El niño busca un objeto de interés cuando está escondido o fuera de la vista"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño mantenerse en una posición sentada sin apoyo o ayuda por más de unos pocos segundos"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": 9,
+    "Percentage": 100,
+    "Area": 1,
+    "Question": "El niño/niña mira hacia un objeto cuando alguien dice \"¡mira!\" y lo señala"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño/niña recoger y comer pequeños trozos de comida con los dedos"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño rodar, gatear, o deslizarse hacia adelante por sí mismo"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño transferir un objeto pequeño (p. ej., una piedra pequeña) de una mano a la otra"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño usar gestos para indicar lo que quiere (por ejemplo, levantar los brazos para indicar que quiere que lo carguen)"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño recoger y dejar caer un objeto pequeño (p. ej., un juguete pequeño) en un balde o tazón mientras está sentado"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño lanzar una piedra o una pelota pequeña hacia adelante con la mano"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño decir una o más palabras (por ejemplo, \"mamá\" o \"ba\" para \"pelota\")"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 3,
+    "Question": "El niño le pide ayuda usando señas o palabras cuando no puede hacer algo por sí mismo (por ejemplo, para alcanzar un objeto alto)"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño caminar varios pasos mientras se aferra a una persona u objeto (p. ej., un mueble o una pared)"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño seguir instrucciones simples (por ejemplo, \"Levántate\" o \"Ven aquí\")"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño mantener una posición de pie por sí mismo, sin agarrarse ni recibir apoyo"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 1,
+    "Question": "Puede el niño señalar a una persona u objeto cuando se le pregunta (p. ej., \" Dónde está mamá \" o \" Dónde está la pelota \")"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño subirse a un objeto como una silla o un banco"
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "Value": null,
+    "Percentage": null,
+    "Area": 2,
+    "Question": "Puede el niño patear una pelota u otro objeto redondo con el pie"
+  }
+]

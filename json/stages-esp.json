@@ -1,0 +1,44 @@
+[
+  {
+    "Minimum": 0,
+    "Maximum": 5,
+    "uri": "https://contentmanager-green.afinidata.com/media/images/milestones/etapa_canguro.png/",
+    "Name": "Los mimosos",
+    "Description": "Tu peque está aprendiendo a conocer y adaptarse a su mundo a través de los sentidos y las interacciones respetuosas y de cariño que tiene contigo y las personas cercanas."
+  },
+  {
+    "Minimum": 6,
+    "Maximum": 11,
+    "uri": "https://contentmanager-green.afinidata.com/media/images/milestones/etapa_elefante.png/",
+    "Name": "Los descubridores",
+    "Description": "Tu peque está descubriendo su propio cuerpo y el entorno a través de actividades sensoriales, motoras y afectivas."
+  },
+  {
+    "Minimum": 12,
+    "Maximum": 17,
+    "uri": "https://contentmanager-green.afinidata.com/media/images/milestones/etapa_buho.png/",
+    "Name": "Los exploradores",
+    "Description": "Tu peque está descubriendo su propio cuerpo y el entorno a través de actividades sensoriales, motoras y afectivas."
+  },
+  {
+    "Minimum": 18,
+    "Maximum": 23,
+    "uri": "https://contentmanager-green.afinidata.com/media/images/milestones/etapa_abeja.png/",
+    "Name": "Los constructores",
+    "Description": "Tu peque está descubriendo su propio cuerpo y el entorno a través de actividades sensoriales, motoras y afectivas."
+  },
+  {
+    "Minimum": 24,
+    "Maximum": 29,
+    "uri": "https://contentmanager-green.afinidata.com/media/images/milestones/etapa_delfin.png/",
+    "Name": "Los imitadores",
+    "Description": "Tu peque está descubriendo su propio cuerpo y el entorno a través de actividades sensoriales, motoras y afectivas."
+  },
+  {
+    "Minimum": 30,
+    "Maximum": 35,
+    "uri": "https://contentmanager-green.afinidata.com/media/images/milestones/etapa_gallina.png/",
+    "Name": "Los comunicadores",
+    "Description": "Tu peque está descubriendo su propio cuerpo y el entorno a través de actividades sensoriales, motoras y afectivas."
+  }
+]
